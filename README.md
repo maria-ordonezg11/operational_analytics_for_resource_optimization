@@ -1,199 +1,211 @@
-# 🏭 Análisis de datos operativos para optimización de recursos
+# 🏭 Operational Data Analysis for Resource Optimization
+### Operational analytics project focused on coolant recovery, maintenance optimization, waste reduction, and cost savings using Excel, Power BI, predictive modeling, and clustering techniques.
 
-## 🧩 Introducción
-La optimización de recursos es fundamental para que cualquier empresa reduzca costos operativos y elimine ineficiencias.
+## 🧩 Introduction
+Resource optimization is critical for organizations seeking to reduce operating costs and eliminate process inefficiencies.
 
-En este proyecto se analizaron datos relacionados con:
+This project analyzes operational data related to:
 
-- La calidad del soluble generado después del maquinado  
-- La cantidad de soluble enviada a disposición  
-- Registros de mantenimiento predictivo y correctivo por máquina  
+- Soluble coolant quality after machining operations
+- Volume of coolant sent for disposal
+- Predictive and corrective maintenance records by machine
 
-El objetivo fue identificar posibles fugas y oportunidades de mejora.
+The primary objective was to identify potential leaks, operational inefficiencies, and improvement opportunities.
 
-A partir de este análisis, se implementaron estrategias que redujeron la cantidad de soluble dispuesto, disminuyendo gastos operativos y contribuyendo a prácticas más sostenibles.
-
----
-
-## 🛠️ Tecnologías utilizadas
-
-**EXCEL | POWER BI | RECOLECCIÓN DE DATOS | LIMPIEZA DE DATOS | TRANSFORMACIÓN DE DATOS | EDA | VISUALIZACIÓN**
+Based on the findings, strategies were implemented to reduce the volume of coolant sent for disposal, lowering operating expenses while supporting more sustainable manufacturing practices.
 
 ---
 
-## 🎯 Preguntas clave
+## 🛠️ Technologies Used
 
-- ¿Qué parámetros de calidad del soluble determinan si puede ser reciclado?  
-- ¿Qué proporción del soluble se envía a disposición sin tratamiento previo?  
-- ¿Qué prácticas actuales generan desperdicio innecesario?  
-- ¿Cuál sería el ahorro estimado al recuperar parte del soluble mediante filtración o reciclaje?  
+**Excel | Power BI | Data Collection | Data Cleaning | Data Transformation | Exploratory Data Analysis (EDA) | Data Visualization**
 
 ---
 
-## 🔄 Metodología
+## 🎯 Key Business Questions
 
-### 📥 1. Recolección de datos
-- Datos obtenidos de formatos físicos en planta  
-- Información sobre:
-  - Calidad del soluble  
-  - Mantenimientos  
-  - Manifiestos de disposición  
+- Which coolant quality parameters determine whether it can be recycled?
+- What percentage of coolant is disposed of without prior treatment?
+- Which current practices contribute to unnecessary waste?
+- What is the estimated cost savings from recovering part of the coolant through filtration or recycling? 
 
 ---
 
-### 🧹 2. Preprocesamiento
-- Limpieza de datos  
-- Estandarización  
-- Eliminación de inconsistencias  
-- Verificación de duplicados  
+## 🔄 Methodology
+
+### 📥 1. Data Collection
+Data was gathered from physical manufacturing records, including:
+
+  - Coolant quality reports
+  - Maintenance logs
+  - Waste disposal manifests
 
 ---
 
-### 🤖 3. Modelado predictivo
-- Estimación del ahorro potencial mediante:
-  - Simulación  
-  - Modelos de regresión  
-- Variables consideradas:
-  - Costo de aceite nuevo  
-  - Costo de disposición  
-  - Volumen recuperable  
+### 🧹 2. Data Preprocessing
+The dataset underwent several preparation steps:
+
+- Data cleaning
+- Data standardization
+- Removal of inconsistencies
+- Duplicate validation
 
 ---
 
-### 🔍 4. Clustering
-- Clasificación del soluble según nivel de contaminación  
-- Identificación de su potencial de recuperación  
+### 🤖 3. Predictive Modeling
+Potential savings were estimated using:
+- Simulation techniques
+- Regression models
+
+Key variables included:
+- New coolant purchase cost
+- Waste disposal cost
+- Recoverable coolant volume
 
 ---
 
-## 📊 Análisis visual de datos operativos
+### 🔍 4. Clustering Analysis
+Coolant samples were classified according to:
+- Contamination level
+- Recovery potential
 
-Este conjunto de visualizaciones permitió:
-
-- Comprender el comportamiento del soluble en el proceso de maquinado  
-- Identificar factores críticos de contaminación  
-- Evaluar el impacto del mantenimiento en la disposición final del recurso  
-
----
-
-### 📈 1. Parámetros promedio de calidad por sección
-El gráfico de líneas muestra los valores promedio de:
-
-- Concentración (%)  
-- pH del soluble  
-
-🔎 Hallazgo: Secciones como la **1 y la 6** presentan desviaciones importantes, indicando deterioro acelerado.
+This segmentation helped identify material suitable for filtration and recycling processes.
 
 ---
 
-### 📊 2. Volumen de disposición por máquina
-El gráfico de barras muestra diferencias significativas en el volumen de soluble enviado a disposición.
+## 📊 Operational Data Analysis
 
-🔎 Hallazgo: Permite identificar máquinas con mayor desperdicio y posibles causas como:
-- Fugas  
-- Contaminación  
-- Ineficiencias operativas  
+The visual analysis enabled:
 
----
-
-### 🧪 3. Tipos de contaminación del soluble
-El gráfico de dona clasifica los principales contaminantes:
-
-- Basura  
-- Residuos de desengrasante  
-- Aceites atrapados (*tramp oil*)  
-- Viruta metálica  
-
-🔎 Hallazgo: Esta segmentación permitió definir estrategias específicas de recuperación.
+- Understanding coolant behavior throughout machining operations
+- Identifying critical contamination factors
+- Evaluating the impact of maintenance practices on resource disposal
 
 ---
 
-### 🔧 4. Distribución de mantenimiento
-El gráfico circular muestra la proporción entre:
+### 📈 1. Average Quality Parameters by Production Section
+A line chart was used to analyze average values of:
 
-- Mantenimiento predictivo  
-- Mantenimiento correctivo  
+- Concentration (%)
+- Coolant pH
 
-🔎 Hallazgo: Una mayor proporción de mantenimiento predictivo respalda su impacto positivo en la operación.
-
----
-
-## 💡 Conclusiones y recomendaciones
-
-### ⚠️ Factores críticos de contaminación
-Las desviaciones en la calidad del soluble están directamente relacionadas con prácticas operativas del personal, como:
-
-- Presencia de basura  
-- Residuos de desengrasante  
-- Materiales ajenos al proceso  
-
-Estos factores aceleran la degradación del soluble.
+🔎 Key Finding 
+Sections 1 and 6 exhibit significant deviations from optimal operating conditions, suggesting accelerated coolant degradation.
 
 ---
 
-### 🚨 Impacto de las fugas
-El análisis de mantenimiento evidenció:
+### 📊 2. Disposal Volume by Machine
+A bar chart highlights substantial differences in disposal volumes among machines.
 
-- Máquinas con historial de fugas presentan:
-  - Mayor consumo de soluble  
-  - Mayor volumen de disposición  
-  - Alta variabilidad en la concentración  
+🔎 Key Finding
+The analysis identified machines with excessive waste generation, potentially caused by:
 
----
-
-### ♻️ Oportunidad de recuperación
-Una parte significativa del soluble puede recuperarse mediante:
-
-- Filtración  
-- Separación de aceites  
-- Mejores prácticas de mantenimiento  
-
-Esto representa una oportunidad directa de ahorro.
+- Equipment leaks
+- Contamination
+- Operational inefficiencies
 
 ---
 
-### 🛠️ Relación mantenimiento–estabilidad
-Las máquinas con mantenimiento predictivo constante mostraron:
+### 🧪 3. Coolant Contamination Types
+A donut chart categorizes the primary contamination sources:
 
-- Mayor estabilidad en la calidad del soluble  
-- Menor volumen de disposición  
+- General waste
+- Degreaser residues
+- Tramp oil
+- Metal chips
 
-✅ Confirmando su impacto positivo en eficiencia operativa.
-
----
-
-## ✅ Recomendaciones
-
-- Estandarizar prácticas de limpieza  
-  - Capacitación y concientización del personal  
-
-- Implementar un programa de reciclaje del soluble  
-  - Separadores de *tramp oil*  
-  - Filtración fina  
-  - Centrífugas  
-
-- Priorizar mantenimiento predictivo  
-  - En máquinas con historial de fugas  
-
-- Monitorear KPIs clave:
-  - Concentración  
-  - pH  
-  - Conductividad  
-  - % de *tramp oil*  
-  - Volumen dispuesto por máquina  
-  - Frecuencia de fugas  
+🔎 Key Finding
+This segmentation enabled the development of targeted recovery and treatment strategies.
 
 ---
 
-## 🚀 Resultado esperado
+### 🔧 4. Maintenance Distribution
+A pie chart compares:
 
-Al implementar estas estrategias se logra:
+- Predictive maintenance
+- Corrective maintenance 
 
-- Reducción de costos operativos  
-- Disminución del volumen de residuos  
-- Mejora en la eficiencia del proceso  
-- Mayor sostenibilidad en la operación  
-- Toma de decisiones basada en datos  
+🔎 Key Finding
+A higher proportion of predictive maintenance is associated with improved operational stability and resource efficiency.
+
+---
+
+## 💡 Conclusions and Recommendations
+
+### ⚠️ Critical Contamination Factors
+Variations in coolant quality are directly linked to operational practices, including:
+
+- Trash contamination
+- Degreaser residues
+- Foreign materials entering the process
+
+These factors accelerate coolant degradation and reduce its useful life.
+
+---
+
+### 🚨 Impact of Equipment Leaks
+Maintenance records revealed that machines with recurring leak histories experience:
+
+- Higher coolant consumption
+- Greater disposal volumes
+- Increased variability in concentration levels
+
+---
+
+### ♻️ Recovery Opportunity
+A significant portion of coolant can potentially be recovered through:
+
+- Filtration systems
+- Oil separation technologies
+- Improved maintenance practices
+
+This represents a direct opportunity for cost reduction.
+
+---
+
+### 🛠️ Maintenance and Process Stability
+Machines receiving consistent predictive maintenance demonstrated:
+
+- Greater coolant quality stability
+- Lower disposal volumes  
+
+✅ Confirming the positive impact of preventive strategies on operational efficiency.
+
+---
+
+## ✅ Recommendations
+
+- Standardize Cleaning Practices
+  - Employee training and awareness programs
+  - Improved operational procedures
+
+- Implement a Coolant Recycling Program
+  - Tramp oil separators
+  - Fine filtration systems
+  - Centrifugal separation equipment 
+
+- Prioritize Predictive Maintenance
+  - Especially for machines with a history of leaks and excessive coolant consumption.
+
+- Monitor Key Performance Indicators (KPIs)
+  - Coolant concentration
+  - pH levels
+  - Conductivity
+  - Tramp oil percentage
+  - Disposal volume by machine
+  - Leak frequency
+
+---
+
+## 🚀 Expected Outcomes
+
+By implementing these recommendations, the organization can achieve:
+
+- Reduced operating costs
+- Lower waste generation
+- Improved process efficiency
+- Enhanced operational sustainability
+- Data-driven decision-making
 
 <p align="center">
   <img src="Dashboard_soluble.JPG" width="700">
